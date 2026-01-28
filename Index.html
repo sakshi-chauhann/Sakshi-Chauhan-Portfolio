@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakshi Chauhan Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Sakshi Chauhan</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="floating-shapes">
+            <div class="shape circle"></div>
+            <div class="shape cross"></div>
+            <div class="shape hex"></div>
+            <div class="shape circle-outline"></div>
+            <div class="shape wavy"></div>
+        </div>
+        
+        <div class="hero-content reveal">
+            <div class="profile-img-container">
+                <img src="sakshi.jpeg" alt="Sakshi Chauhan" class="profile-img">
+            </div>
+            <h1>Hi, I'm <span class="highlight">Sakshi Chauhan</span></h1>
+            <p class="subtitle">Full Stack Web Developer (MERN)</p>
+            <div class="hero-tags">
+                <span>Frontend Development</span> • 
+                <span>API Integration</span> • 
+                <span>UI Performance</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container reveal">
+            <div class="skill-category">
+                <h3><i class="fas fa-paint-brush"></i> Frontend</h3>
+                <ul>
+                    <li>React.js</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>HTML5 & CSS3</li>
+                    <li>Responsive UI</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Backend</h3>
+                <ul>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>Python (Flask)</li>
+                    <li>RESTful APIs</li>
+                    <li>MongoDB & SQL</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Tools</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>Socket.IO</li>
+                    <li>Razorpay</li>
+                    <li>Postman</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / What I Offer Section -->
+    <section id="services" class="services section">
+        <h2 class="section-title">What I Offer</h2>
+        <div class="services-grid reveal">
+            <div class="service-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Frontend Development</h3>
+                <p>Building clean and responsive websites that look good on all devices with a focus on simple designs and smooth navigation.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-plug"></i>
+                <h3>API Integration</h3>
+                <p>Connecting frontend applications with backend APIs to ensure real data loads properly and works smoothly.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bolt"></i>
+                <h3>UI Performance</h3>
+                <p>Keeping websites fast and smooth with clean code to ensure pages load quickly without lag.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid reveal">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="project-2.png" alt="The Taste Yard">
+                </div>
+                <div class="project-info">
+                    <h3>The Taste Yard</h3>
+                    <p>Digital Restaurant Ordering & Billing Platform with real-time cart and Razorpay integration.</p>
+                    <div class="tech-stack">React.js, Flask, Razorpay</div>
+                    <a href="https://github.com/sakshi-chauhann/-Digital-Restaurant-Ordering-Billing-Platform-" class="github-btn"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="project-1.png" alt="Student Chat Platform">
+                </div>
+                <div class="project-info">
+                    <h3>Student Chat Platform</h3>
+                    <p>University-exclusive chat platform for real-time messaging and academic resource sharing.</p>
+                    <div class="tech-stack">Node.js, Express, Socket.IO, MongoDB</div>
+                    <a href="https://github.com/sakshi-chauhann/Student-Chat-Platform" class="github-btn"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline reveal">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Bachelor of Computer Applications (BCA)</h3>
+                    <p class="institution">Graphic Era Hill University, Dehradun</p>
+                    <span class="date">June 2023 – June 2026</span>
+                    <p class="grade">CGPA: 7.54</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Senior Secondary (XII – CBSE)</h3>
+                    <p class="institution">St. Mary’s Academy, Saharanpur</p>
+                    <span class="date">Completed: 2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="contact-container reveal">
+            <h2 class="section-title">Contact</h2>
+            
+            <div class="contact-details">
+                <p><i class="fas fa-envelope"></i>sakshiichauhann13@example.com</p>
+                <p><i class="fas fa-phone"></i> +91 6396476521</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/sakshi-chauhann"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/sakshi-chauhan-8717a228b"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sakshi Chauhan. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
